@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets & local config
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+.cursor/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Generated outputs (may contain PHI)
+output/
+!output/.gitkeep
+
+# Medical PDFs and PHI artifacts — do not publish
+*.pdf
+*.png
+*.jpg
+*.jpeg
+structured_document.json
+Input-Example*
+
+# Keep example folder placeholder only
+samples/*
+!samples/.gitkeep
+
+# Logs & caches
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage

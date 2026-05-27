@@ -1,0 +1,12 @@
+# MedRecs — non-OCR region detection
+pydantic>=2.6.0
+python-dotenv>=1.0.0
+pymupdf>=1.24.0
+pdfplumber>=0.11.0
+Pillow>=10.0.0
+numpy>=1.26.0
+pytesseract>=0.3.10
+google-genai>=1.0.0
+mistralai>=2.0.0
+anthropic>=0.40.0
+streamlit>=1.32.0
